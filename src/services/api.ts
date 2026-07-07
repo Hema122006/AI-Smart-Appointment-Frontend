@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:8080/api",
+  baseURL: "https://ai-smart-appointment-backend-9xol.onrender.com",
 });
 
 api.interceptors.request.use((config) => {

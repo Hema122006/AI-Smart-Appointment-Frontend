@@ -39,7 +39,7 @@ function MedicalHistory(){
 
             const response=await axios.get(
 
-                `http://localhost:8080/api/appointments/history/${patientName}`,
+                `https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments/history/${patientName}`,
 
                 {
 

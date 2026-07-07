@@ -2,6 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import { Link, useNavigate } from "react-router-dom";
 import "../css/Login.css";
+const API = import.meta.env.VITE_API_URL;
 
 function Login() {
 
@@ -15,7 +16,7 @@ function Login() {
         try {
 
             const response = await axios.post(
-                "http://localhost:8080/api/auth/login",
+                `${API}/api/auth/login`,
                 {
                     email,
                     password

@@ -30,7 +30,7 @@ function DoctorAppointments() {
         try {
 
             const response = await axios.get(
-                "http://localhost:8080/api/appointments",
+                "https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -53,7 +53,7 @@ function DoctorAppointments() {
         try {
 
             await axios.put(
-                `http://localhost:8080/api/appointments/${id}/status?status=${status}`,
+                `https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments/${id}/status?status=${status}`,
                 {},
                 {
                     headers: {

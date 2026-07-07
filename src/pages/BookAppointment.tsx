@@ -19,7 +19,7 @@ function BookAppointment() {
         try {
 
             await axios.post(
-                "http://localhost:8080/api/appointments/book",
+                "https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments/book",
                 {
                     patientName,
                     doctorName,

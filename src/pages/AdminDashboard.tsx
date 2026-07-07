@@ -31,7 +31,7 @@ function AdminDashboard() {
         try {
 
             const response = await axios.get(
-                "http://localhost:8080/api/appointments/dashboard-stats",
+                "https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments/dashboard-stats",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

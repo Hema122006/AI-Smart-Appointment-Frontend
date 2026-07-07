@@ -29,7 +29,7 @@ function MyAppointments() {
         try {
 
             const response = await axios.get(
-                "http://localhost:8080/api/appointments",
+                "https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -60,7 +60,7 @@ function MyAppointments() {
         try {
 
             await axios.delete(
-                `http://localhost:8080/api/appointments/${id}`,
+                `https://ai-smart-appointment-backend-9xol.onrender.com/api/appointments/${id}`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
